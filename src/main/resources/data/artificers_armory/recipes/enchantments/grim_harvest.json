@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "artificers_armory:grim_harvest",
+  "level_cost": 7,
+  "magical_scrap_cost": 1,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:skeleton_skull"
+    }
+  }
+}

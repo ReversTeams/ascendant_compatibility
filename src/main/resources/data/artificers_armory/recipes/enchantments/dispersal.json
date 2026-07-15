@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "artificers_armory:dispersal",
+  "level_cost": 3,
+  "magical_scrap_cost": 2,
+  "primary_ingredient": {
+    "count": 4,
+    "ingredient": {
+      "item": "minecraft:ink_sac"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 4,
+    "ingredient": {
+      "item": "minecraft:fire_charge"
+    }
+  }
+}

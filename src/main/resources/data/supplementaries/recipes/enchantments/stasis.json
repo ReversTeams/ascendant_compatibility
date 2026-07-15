@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "supplementaries:stasis",
+  "level_cost": 1,
+  "magical_scrap_cost": 1,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 4,
+    "ingredient": {
+      "item": "minecraft:slime_ball"
+    }
+  }
+}

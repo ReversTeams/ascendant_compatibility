@@ -1,0 +1,9 @@
+build
+run
+runs
+bin
+.gradle
+.mcreator
+.vscode
+*~
+arc
