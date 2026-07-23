@@ -28,14 +28,14 @@ jobs:
         uses: tristankechlo/publish-mc-mod@v2.0.0
         with:
           mc-version: "1.20.1"
-          mod-version: "1.0.0"
+          mod-version: "1.1.0"
           curseforge-id: 1610761
           modrinth-id: "n8etSRyX"
           version-range: "[1.20.1,1.20.2)"
           version-type: "release"
           loaders: "forge"
           changelog: |
-            - Release version
+            - Added compatibility for Biomancy, Butchery, Consecration and Dungeon Now Loading.
 
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}

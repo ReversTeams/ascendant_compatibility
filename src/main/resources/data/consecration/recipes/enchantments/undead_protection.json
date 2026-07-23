@@ -1,18 +1,18 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
-  "enchantment": "create:capacity",
-  "level_cost": 3,
+  "enchantment": "consecration:undead_protection",
+  "level_cost": 5,
   "magical_scrap_cost": 1,
   "primary_ingredient": {
-    "count": 1,
+    "count": 16,
     "ingredient": {
-      "item": "create:fluid_tank"
+      "item": "minecraft:glowstone_dust"
     }
   },
   "secondary_ingredient": {
-    "count": 16,
+    "count": 8,
     "ingredient": {
-      "item": "minecraft:copper_ingot"
+      "item": "minecraft:gold_ingot"
     }
   }
 }

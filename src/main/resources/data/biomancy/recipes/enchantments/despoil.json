@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "biomancy:despoil",
+  "level_cost": 7,
+  "magical_scrap_cost": 3,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "biomancy:primordial_core"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 4,
+    "ingredient": {
+      "item": "biomancy:exotic_dust"
+    }
+  }
+}
