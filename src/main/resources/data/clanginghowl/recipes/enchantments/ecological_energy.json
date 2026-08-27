@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "clanginghowl:ecological_energy",
+  "level_cost": 7,
+  "magical_scrap_cost": 3,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "clanginghowl:extraterrestrial_energy_crystal"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:lightning_rod"
+    }
+  }
+}

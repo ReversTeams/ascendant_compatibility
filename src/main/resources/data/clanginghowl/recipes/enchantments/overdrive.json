@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "clanginghowl:overdrive",
+  "level_cost": 10,
+  "magical_scrap_cost": 3,
+  "primary_ingredient": {
+    "count": 4,
+    "ingredient": {
+      "item": "clanginghowl:blaze_fuel"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 16,
+    "ingredient": {
+      "item": "clanginghowl:extraterrestrial_energy_crystal"
+    }
+  }
+}

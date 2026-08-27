@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "clanginghowl:fuel_burst",
+  "level_cost": 3,
+  "magical_scrap_cost": 1,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "clanginghowl:blaze_burner"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 9,
+    "ingredient": {
+      "item": "minecraft:blaze_rod"
+    }
+  }
+}

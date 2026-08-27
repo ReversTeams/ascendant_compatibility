@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "clanginghowl:tunnel_driller",
+  "level_cost": 10,
+  "magical_scrap_cost": 5,
+  "primary_ingredient": {
+    "count": 3,
+    "ingredient": {
+      "item": "clanginghowl:drill_bit"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 16,
+    "ingredient": {
+      "item": "clanginghowl:extraterrestrial_energy_crystal"
+    }
+  }
+}
