@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "artificers_armory:hex",
+  "level_cost": 10,
+  "magical_scrap_cost": 5,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:wither_skeleton_skull"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 2,
+    "ingredient": {
+      "item": "minecraft:soul_lantern"
+    }
+  }
+}

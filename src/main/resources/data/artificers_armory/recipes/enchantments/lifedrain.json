@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "artificers_armory:lifedrain",
+  "level_cost": 5,
+  "magical_scrap_cost": 3,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:ghast_tear"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 3,
+    "ingredient": {
+      "item": "minecraft:glistering_melon_slice"
+    }
+  }
+}

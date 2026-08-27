@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "artificers_armory:mobile_gear",
+  "level_cost": 5,
+  "magical_scrap_cost": 3,
+  "primary_ingredient": {
+    "count": 3,
+    "ingredient": {
+      "item": "minecraft:piston"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:grindstone"
+    }
+  }
+}

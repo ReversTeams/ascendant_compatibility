@@ -1,0 +1,18 @@
+ {
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "artificers_armory:transmutation",
+  "level_cost": 5,
+  "magical_scrap_cost": 1,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:brewing_stand"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:rabbit_foot"
+    }
+  }
+}

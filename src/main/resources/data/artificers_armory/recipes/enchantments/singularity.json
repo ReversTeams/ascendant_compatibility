@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "artificers_armory:singularity",
+  "level_cost": 10,
+  "magical_scrap_cost": 3,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 16,
+    "ingredient": {
+      "item": "minecraft:ender_pearl"
+    }
+  }
+}

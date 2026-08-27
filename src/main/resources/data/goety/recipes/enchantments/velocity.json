@@ -1,0 +1,18 @@
+{
+  "type": "ascendant_arcana:enchantment_recipe",
+  "enchantment": "create:capacity",
+  "level_cost": 3,
+  "magical_scrap_cost": 1,
+  "primary_ingredient": {
+    "count": 1,
+    "ingredient": {
+      "item": "create:fluid_tank"
+    }
+  },
+  "secondary_ingredient": {
+    "count": 16,
+    "ingredient": {
+      "item": "minecraft:copper_ingot"
+    }
+  }
+}
