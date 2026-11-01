@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:flamethrower",
-  "level_cost": 5,
-  "magical_scrap_cost": 2,
-  "primary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "minecraft:lava_bucket"
+  "levels": [
+    {
+      "level_cost": 5,
+      "primary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "minecraft:lava_bucket"
+        }
+      },
+      "scrap_stack": {
+        "count": 2,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 4,
+        "ingredient": {
+          "item": "minecraft:fire_charge"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 4,
-    "ingredient": {
-      "item": "minecraft:fire_charge"
-    }
-  }
+  ]
 }

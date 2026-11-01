@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "dungeonnowloading:durable",
-  "level_cost": 5,
-  "magical_scrap_cost": 1,
-  "primary_ingredient": {
-    "count": 16,
-    "ingredient": {
-      "item": "minecraft:obsidian"
+  "levels": [
+    {
+      "level_cost": 5,
+      "primary_ingredient": {
+        "count": 16,
+        "ingredient": {
+          "item": "minecraft:obsidian"
+        }
+      },
+      "scrap_stack": {
+        "count": 1,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 4,
+        "ingredient": {
+          "item": "minecraft:diamond"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 4,
-    "ingredient": {
-      "item": "minecraft:diamond"
-    }
-  }
+  ]
 }

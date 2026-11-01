@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:phylactery",
-  "level_cost": 10,
-  "magical_scrap_cost": 7,
-  "primary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "minecraft:wither_skeleton_skull"
+  "levels": [
+    {
+      "level_cost": 10,
+      "primary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "minecraft:wither_skeleton_skull"
+        }
+      },
+      "scrap_stack": {
+        "count": 7,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "minecraft:wither_skeleton_skull"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "minecraft:wither_skeleton_skull"
-    }
-  }
+  ]
 }

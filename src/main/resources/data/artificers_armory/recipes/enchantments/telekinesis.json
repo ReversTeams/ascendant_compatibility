@@ -1,18 +1,27 @@
- {
+{
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:telekinesis",
-  "level_cost": 5,
-  "magical_scrap_cost": 1,
-  "primary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "minecraft:ender_eye"
+  "levels": [
+    {
+      "level_cost": 5,
+      "primary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "minecraft:ender_eye"
+        }
+      },
+      "scrap_stack": {
+        "count": 1,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 16,
+        "ingredient": {
+          "item": "minecraft:amethyst_shard"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 16,
-    "ingredient": {
-      "item": "minecraft:amethyst_shard"
-    }
-  }
+  ]
 }

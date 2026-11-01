@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "clanginghowl:fuel_saving",
-  "level_cost": 5,
-  "magical_scrap_cost": 1,
-  "primary_ingredient": {
-    "count": 4,
-    "ingredient": {
-      "item": "clanginghowl:blaze_fuel"
+  "levels": [
+    {
+      "level_cost": 5,
+      "primary_ingredient": {
+        "count": 4,
+        "ingredient": {
+          "item": "clanginghowl:blaze_fuel"
+        }
+      },
+      "scrap_stack": {
+        "count": 1,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "minecraft:redstone_block"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "minecraft:redstone_block"
-    }
-  }
+  ]
 }

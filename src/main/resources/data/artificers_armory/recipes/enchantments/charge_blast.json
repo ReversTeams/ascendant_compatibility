@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:charge_blast",
-  "level_cost": 9,
-  "magical_scrap_cost": 5,
-  "primary_ingredient": {
-    "count": 8,
-    "ingredient": {
-      "item": "minecraft:tnt"
+  "levels": [
+    {
+      "level_cost": 9,
+      "primary_ingredient": {
+        "count": 8,
+        "ingredient": {
+          "item": "minecraft:tnt"
+        }
+      },
+      "scrap_stack": {
+        "count": 5,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 8,
+        "ingredient": {
+          "item": "minecraft:fire_charge"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 8,
-    "ingredient": {
-      "item": "minecraft:fire_charge"
-    }
-  }
+  ]
 }

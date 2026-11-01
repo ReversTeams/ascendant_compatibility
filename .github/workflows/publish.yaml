@@ -28,14 +28,14 @@ jobs:
         uses: tristankechlo/publish-mc-mod@v2.0.0
         with:
           mc-version: "1.20.1"
-          mod-version: "1.1.1"
+          mod-version: "1.2.0"
           curseforge-id: 1610761
           modrinth-id: "n8etSRyX"
           version-range: "[1.20.1,1.20.2)"
           version-type: "release"
           loaders: "forge"
           changelog: |
-            - Added full compatibility for Artificers Armory and Clanging Howl.
+            - Now supports Ascendant Arcana 0.13+
 
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}

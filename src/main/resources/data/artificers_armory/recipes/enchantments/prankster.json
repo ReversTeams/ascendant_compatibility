@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:prankster",
-  "level_cost": 5,
-  "magical_scrap_cost": 1,
-  "primary_ingredient": {
-    "count": 4,
-    "ingredient": {
-      "item": "minecraft:glowstone_dust"
+  "levels": [
+    {
+      "level_cost": 5,
+      "primary_ingredient": {
+        "count": 4,
+        "ingredient": {
+          "item": "minecraft:glowstone_dust"
+        }
+      },
+      "scrap_stack": {
+        "count": 1,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 32,
+        "ingredient": {
+          "item": "minecraft:sugar"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 32,
-    "ingredient": {
-      "item": "minecraft:sugar"
-    }
-  }
+  ]
 }

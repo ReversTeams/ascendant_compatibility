@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:delirium",
-  "level_cost": 5,
-  "magical_scrap_cost": 5,
-  "primary_ingredient": {
-    "count": 4,
-    "ingredient": {
-      "item": "minecraft:pufferfish"
+  "levels": [
+    {
+      "level_cost": 5,
+      "primary_ingredient": {
+        "count": 4,
+        "ingredient": {
+          "item": "minecraft:pufferfish"
+        }
+      },
+      "scrap_stack": {
+        "count": 5,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 16,
+        "ingredient": {
+          "item": "minecraft:jungle_leaves"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 16,
-    "ingredient": {
-      "item": "minecraft:jungle_leaves"
-    }
-  }
+  ]
 }

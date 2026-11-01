@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "biomancy:surgical_precision",
-  "level_cost": 7,
-  "magical_scrap_cost": 3,
-  "primary_ingredient": {
-    "count": 2,
-    "ingredient": {
-      "item": "biomancy:mob_fang"
+  "levels": [
+    {
+      "level_cost": 7,
+      "primary_ingredient": {
+        "count": 2,
+        "ingredient": {
+          "item": "biomancy:mob_fang"
+        }
+      },
+      "scrap_stack": {
+        "count": 3,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 2,
+        "ingredient": {
+          "item": "biomancy:mob_claw"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 2,
-    "ingredient": {
-      "item": "biomancy:mob_claw"
-    }
-  }
+  ]
 }

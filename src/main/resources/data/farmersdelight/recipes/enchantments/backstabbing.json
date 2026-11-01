@@ -1,12 +1,21 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "farmersdelight:backstabbing",
-  "level_cost": 3,
-  "magical_scrap_cost": 1,
-  "primary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "farmersdelight:diamond_knife"
+  "levels": [
+    {
+      "level_cost": 3,
+      "primary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "farmersdelight:diamond_knife"
+        }
+      },
+      "scrap_stack": {
+        "count": 1,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      }
     }
-  }
+  ]
 }

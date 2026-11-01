@@ -1,18 +1,27 @@
- {
+{
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:warming_light",
-  "level_cost": 3,
-  "magical_scrap_cost": 1,
-  "primary_ingredient": {
-    "count": 8,
-    "ingredient": {
-      "item": "minecraft:vine"
+  "levels": [
+    {
+      "level_cost": 3,
+      "primary_ingredient": {
+        "count": 8,
+        "ingredient": {
+          "item": "minecraft:vine"
+        }
+      },
+      "scrap_stack": {
+        "count": 1,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "minecraft:ender_eye"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "minecraft:ender_eye"
-    }
-  }
+  ]
 }

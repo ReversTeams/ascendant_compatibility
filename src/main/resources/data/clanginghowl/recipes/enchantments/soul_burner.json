@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "clanginghowl:soul_burner",
-  "level_cost": 3,
-  "magical_scrap_cost": 1,
-  "primary_ingredient": {
-    "count": 4,
-    "ingredient": {
-      "item": "clanginghowl:blaze_fuel"
+  "levels": [
+    {
+      "level_cost": 3,
+      "primary_ingredient": {
+        "count": 4,
+        "ingredient": {
+          "item": "clanginghowl:blaze_fuel"
+        }
+      },
+      "scrap_stack": {
+        "count": 1,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 16,
+        "ingredient": {
+          "item": "minecraft:soul_soil"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 16,
-    "ingredient": {
-      "item": "minecraft:soul_soil"
-    }
-  }
+  ]
 }

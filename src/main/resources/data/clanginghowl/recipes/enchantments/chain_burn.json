@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "clanginghowl:chain_burn",
-  "level_cost": 7,
-  "magical_scrap_cost": 3,
-  "primary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "clanginghowl:blaze_fuel"
+  "levels": [
+    {
+      "level_cost": 7,
+      "primary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "clanginghowl:blaze_fuel"
+        }
+      },
+      "scrap_stack": {
+        "count": 3,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "minecraft:flint_and_steel"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "minecraft:flint_and_steel"
-    }
-  }
+  ]
 }

@@ -1,12 +1,21 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "create:potato_recovery",
-  "level_cost": 3,
-  "magical_scrap_cost": 1,
-  "primary_ingredient": {
-    "count": 64,
-    "ingredient": {
-      "item": "minecraft:potato"
+  "levels": [
+    {
+      "level_cost": 3,
+      "primary_ingredient": {
+        "count": 64,
+        "ingredient": {
+          "item": "minecraft:potato"
+        }
+      },
+      "scrap_stack": {
+        "count": 1,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      }
     }
-  }
+  ]
 }

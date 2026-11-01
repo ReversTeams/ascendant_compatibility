@@ -1,18 +1,27 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "biomancy:parasitic_metabolism",
-  "level_cost": 9,
-  "magical_scrap_cost": 4,
-  "primary_ingredient": {
-    "count": 1,
-    "ingredient": {
-      "item": "biomancy:creator_mix"
+  "levels": [
+    {
+      "level_cost": 9,
+      "primary_ingredient": {
+        "count": 1,
+        "ingredient": {
+          "item": "biomancy:creator_mix"
+        }
+      },
+      "scrap_stack": {
+        "count": 4,
+        "ingredient": {
+          "item": "ascendant_arcana:enchanted_scrap"
+        }
+      },
+      "secondary_ingredient": {
+        "count": 4,
+        "ingredient": {
+          "item": "biomancy:flesh_bits"
+        }
+      }
     }
-  },
-  "secondary_ingredient": {
-    "count": 4,
-    "ingredient": {
-      "item": "biomancy:flesh_bits"
-    }
-  }
+  ]
 }
