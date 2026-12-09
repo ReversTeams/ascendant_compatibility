@@ -28,14 +28,14 @@ jobs:
         uses: tristankechlo/publish-mc-mod@v2.0.0
         with:
           mc-version: "1.21.1"
-          mod-version: "1.2.1"
+          mod-version: "1.2.2"
           curseforge-id: 1610761
           modrinth-id: "n8etSRyX"
           version-range: "[1.21.1,1.21.2)"
           version-type: "release"
           loaders: "neoforge"
           changelog: |
-            - Fixed loader version crash
+            - Fixed Dungeon Now Loading enchantment crash
 
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
