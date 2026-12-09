@@ -27,16 +27,16 @@ jobs:
       - name: Publish mod files
         uses: tristankechlo/publish-mc-mod@v2.0.0
         with:
-          mc-version: "1.20.1"
+          mc-version: "1.21.1"
           mod-version: "1.2.0"
           curseforge-id: 1610761
           modrinth-id: "n8etSRyX"
           version-range: "[1.20.1,1.20.2)"
           version-type: "release"
-          loaders: "forge"
+          loaders: "neoforge"
           changelog: |
-            - Now supports Ascendant Arcana 0.13+
+            - Ported to 1.21.1
 
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          forge-glob: ./build/libs/*-universal-!(*-dev|*-sources|*-javadoc).jar
+          neoforge-glob: ./build/libs/*-universal-!(*-dev|*-sources|*-javadoc).jar
