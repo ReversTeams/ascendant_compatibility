@@ -28,14 +28,14 @@ jobs:
         uses: tristankechlo/publish-mc-mod@v2.0.0
         with:
           mc-version: "1.21.1"
-          mod-version: "1.2.0"
+          mod-version: "1.2.1"
           curseforge-id: 1610761
           modrinth-id: "n8etSRyX"
-          version-range: "[1.20.1,1.20.2)"
+          version-range: "[1.21.1,1.21.2)"
           version-type: "release"
           loaders: "neoforge"
           changelog: |
-            - Ported to 1.21.1
+            - Fixed loader version crash
 
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
