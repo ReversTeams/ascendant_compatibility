@@ -1,5 +1,5 @@
 modLoader = "lowcodefml"
-loaderVersion = "${neoforge_version_range}"
+loaderVersion = "${loader_version_range}"
 #issueTrackerURL = ""
 license = "${mod_license}"
 
