@@ -1,6 +1,7 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:super_overclock",
+  "required_power": 70,
   "levels": [
     {
       "level_cost": 10,

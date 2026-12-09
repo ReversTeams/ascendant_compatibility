@@ -1,6 +1,7 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:prankster",
+  "required_power": 20,
   "levels": [
     {
       "level_cost": 5,

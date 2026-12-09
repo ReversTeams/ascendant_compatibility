@@ -1,6 +1,7 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "dungeonnowloading:durable",
+  "required_power": 20,
   "levels": [
     {
       "level_cost": 5,

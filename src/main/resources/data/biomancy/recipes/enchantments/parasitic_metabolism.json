@@ -1,6 +1,7 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "biomancy:parasitic_metabolism",
+  "required_power": 50,
   "levels": [
     {
       "level_cost": 9,

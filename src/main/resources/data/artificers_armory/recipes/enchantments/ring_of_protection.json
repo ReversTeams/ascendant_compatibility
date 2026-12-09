@@ -1,6 +1,7 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "artificers_armory:ring_of_protection",
+  "required_power": 70,
   "levels": [
     {
       "level_cost": 10,

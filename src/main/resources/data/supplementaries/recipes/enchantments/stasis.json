@@ -1,6 +1,7 @@
 {
   "type": "ascendant_arcana:enchantment_recipe",
   "enchantment": "supplementaries:stasis",
+  "required_power": 5,
   "levels": [
     {
       "level_cost": 1,
